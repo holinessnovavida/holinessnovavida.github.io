@@ -1,0 +1,15 @@
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5.5rem;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--creme);color:var(--carvao);font:400 1.0625rem/1.5 var(--fonte);-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,p,ul,ol{margin:0;padding:0}
+ul,ol{list-style:none}
+h1,h2,h3,h4{font-weight:700;line-height:1;letter-spacing:-.03em;text-wrap:balance}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+main:focus{outline:none}
+:focus-visible{outline:3px solid var(--cobalto);outline-offset:3px}
+.cultos :focus-visible,.menu :focus-visible{outline-color:var(--ciano)}
+.pular{position:fixed;left:1rem;top:-5rem;z-index:20;background:var(--carvao);color:var(--creme);padding:.75rem 1.25rem}
+.pular:focus{top:1rem}
+.so-leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}

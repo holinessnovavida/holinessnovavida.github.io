@@ -1,0 +1,15 @@
+/* Só vale com a classe .anima, posta pelo JavaScript quando o movimento é permitido. */
+.anima .linha{overflow:hidden;padding-bottom:.26em;margin-bottom:-.26em}
+.anima .linha>span{animation:sobe .65s var(--suave) both}
+.anima .linha:nth-child(2)>span{animation-delay:.08s}.anima .linha:nth-child(3)>span{animation-delay:.16s}
+.anima .lugar{animation:chega .6s .45s var(--suave) both}
+.anima .p1,.anima .p2{animation:aparece .4s .3s both}
+.anima [data-entra]{transition:opacity .5s,transform .6s var(--suave)}
+.anima [data-entra]:not(.visto){opacity:0;transform:translateY(20px)}
+.anima .encontro::before{transition:transform .7s var(--suave)}
+.anima .encontro:not(.visto)::before{transform:scaleX(0)}
+.anima dialog[open]{animation:aparece .2s both}
+@keyframes sobe{from{transform:translateY(130%)}}
+@keyframes chega{from{transform:translate(-100px,-100px);opacity:0}}
+@keyframes aparece{from{opacity:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}

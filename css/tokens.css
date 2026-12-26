@@ -1,0 +1,12 @@
+/* Identidade v4. Trocar aqui muda o site inteiro. */
+@font-face{font-family:"Inter Holiness";src:url(../assets/fonts/Inter-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Inter Holiness";src:url(../assets/fonts/Inter-700.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{
+  --carvao:#141318;--creme:#FFF3D9;--cobalto:#1543C9;--laranja:#FF6500;--coral:#F44743;--violeta:#6924CD;--ciano:#26D8EF;
+  /* Segoe UI só quando já existe no aparelho; o arquivo dela não é distribuído. */
+  --fonte:"Segoe UI","Inter Holiness",system-ui,sans-serif;
+  --margem:clamp(1.25rem,5.2vw,3.75rem);
+  --largura:82.5rem;
+  --lado:max(var(--margem),calc((100vw - var(--largura))/2));
+  --suave:cubic-bezier(.2,.8,.2,1);
+}
