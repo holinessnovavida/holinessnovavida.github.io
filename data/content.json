@@ -1,0 +1,224 @@
+{
+ "igreja": {
+  "nome": "Igreja Missionária Holiness Nova Vida",
+  "nomeCurto": "Holiness Nova Vida",
+  "instagram": "https://www.instagram.com/holiness_novavida/",
+  "youtube": "https://www.youtube.com/@holinessnovavida7387",
+  "status": "confirmed"
+ },
+ "fuso": "America/Sao_Paulo",
+ "unidades": {
+  "adelina": {
+   "nome": "Jardim Adelina",
+   "endereco": "Rua Cristina Barros de Oliveira, 25",
+   "bairro": "Jardim Adelina",
+   "status": "confirmed",
+   "municipio": {
+    "valor": "Mauá, SP",
+    "status": "confirmed"
+   },
+   "cep": {
+    "valor": "09330-292",
+    "status": "confirmed"
+   },
+   "mapa": {
+    "valor": "https://www.google.com/maps/dir/?api=1&destination=Rua%20Cristina%20Barros%20de%20Oliveira%2C%2025%2C%20Jardim%20Adelina%2C%20Mau%C3%A1%20-%20SP%2C%2009330-292",
+    "status": "confirmed"
+   }
+  },
+  "pilar": {
+   "nome": "Jardim Pilar",
+   "endereco": "Rua Porto Feliz, 785",
+   "bairro": "Jardim Pilar",
+   "status": "confirmed",
+   "municipio": {
+    "valor": "Mauá, SP",
+    "status": "confirmed"
+   },
+   "cep": {
+    "valor": "09370-260",
+    "status": "confirmed"
+   },
+   "mapa": {
+    "valor": "https://www.google.com/maps/dir/?api=1&destination=Rua%20Porto%20Feliz%2C%20785%2C%20Jardim%20Pilar%2C%20Mau%C3%A1%20-%20SP%2C%2009370-260",
+    "status": "confirmed"
+   }
+  }
+ },
+ "programacao": [
+  {
+   "dia": 0,
+   "hora": "09:30",
+   "nome": "Culto",
+   "unidades": [
+    "adelina",
+    "pilar"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "dia": 3,
+   "hora": "19:30",
+   "nome": "Oração",
+   "unidades": [
+    "adelina"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "dia": 4,
+   "hora": "19:30",
+   "nome": "Oração",
+   "unidades": [
+    "pilar"
+   ],
+   "status": "confirmed"
+  },
+  {
+   "dia": 5,
+   "hora": "19:30",
+   "nome": "Estudo Bíblico",
+   "unidades": [
+    "adelina"
+   ],
+   "status": "confirmed"
+  }
+ ],
+ "domingos": [
+  {
+   "ordem": 1,
+   "tema": "Santa Ceia",
+   "culto": "Culto de Santa Ceia",
+   "cor": "creme"
+  },
+  {
+   "ordem": 2,
+   "tema": "Missões",
+   "culto": "Culto de Missões",
+   "cor": "coral"
+  },
+  {
+   "ordem": 3,
+   "tema": "Família",
+   "culto": "Culto da Família",
+   "cor": "laranja"
+  },
+  {
+   "ordem": 4,
+   "tema": "Avivamento",
+   "culto": "Culto de Avivamento",
+   "cor": "violeta"
+  },
+  {
+   "ordem": 5,
+   "tema": "Mulheres",
+   "culto": "Culto das Mulheres",
+   "cor": "ciano"
+  }
+ ],
+ "excecoes": [
+  {
+   "data": "2026-12-27",
+   "motivo": "Culto de Ação de Graças no lugar do tema do domingo",
+   "encontros": [
+    {
+     "hora": "09:30",
+     "nome": "Culto de Ação de Graças",
+     "unidades": [
+      "adelina",
+      "pilar"
+     ]
+    }
+   ],
+   "status": "confirmed"
+  }
+ ],
+ "primeiraVisita": [
+  {
+   "pergunta": "O que faço quando chegar?",
+   "resposta": "Procure nossa equipe de recepção e conte que é sua primeira vez. Vamos acompanhar você até o salão e ajudar no que precisar.",
+   "status": "confirmed"
+  },
+  {
+   "pergunta": "Como devo me vestir?",
+   "resposta": "Venha com uma roupa em que você se sinta confortável. O importante é estar com a gente.",
+   "status": "confirmed"
+  },
+  {
+   "pergunta": "Preciso conhecer alguém para participar?",
+   "resposta": "Você pode vir sozinho, com amigos ou com sua família. Será um prazer receber você.",
+   "status": "confirmed"
+  },
+  {
+   "pergunta": "O que acontece durante o culto?",
+   "resposta": "É um momento para cantarmos juntos, orarmos e ouvirmos uma mensagem baseada na Bíblia.",
+   "status": "confirmed"
+  },
+  {
+   "pergunta": "Quanto tempo dura o culto?",
+   "resposta": "O culto de domingo vai das 9h30 às 11h30.",
+   "status": "confirmed"
+  },
+  {
+   "pergunta": "Posso levar meus filhos?",
+   "resposta": "Pode, sim. Temos uma sala para crianças.",
+   "status": "confirmed"
+  },
+  {
+   "pergunta": "Existe estacionamento?",
+   "resposta": "O estacionamento é na rua.",
+   "status": "confirmed"
+  },
+  {
+   "pergunta": "A igreja possui acessibilidade?",
+   "resposta": "Temos rampa de acesso e banheiro adaptado.",
+   "status": "confirmed"
+  }
+ ],
+ "quemSomos": {
+  "status": "confirmed",
+  "paragrafos": [
+   "Somos a Igreja Missionária Holiness Nova Vida. Uma comunidade de pessoas que desejam conhecer Jesus, crescer na fé e compartilhar o amor de Deus em cada encontro.",
+   "Acreditamos no valor de caminhar juntos, de cuidar uns dos outros e de viver o Evangelho também nos pequenos momentos da vida.",
+   "Queremos ser uma igreja de portas abertas, onde cada pessoa encontre espaço para aprender, servir, recomeçar e construir relacionamentos verdadeiros."
+  ],
+  "essencia": [
+   {
+    "titulo": "Jesus no centro",
+    "texto": "Desejamos que os ensinamentos de Jesus orientem nossa maneira de viver, servir e amar."
+   },
+   {
+    "titulo": "Uma vida em comunidade",
+    "texto": "Acreditamos que a caminhada da fé é enriquecida quando compartilhamos alegrias, desafios e aprendizados."
+   },
+   {
+    "titulo": "Fé para o dia a dia",
+    "texto": "Queremos viver aquilo que aprendemos na Palavra, dentro e fora da igreja."
+   },
+   {
+    "titulo": "Amor que se estende",
+    "texto": "Desejamos levar esperança e cuidado às pessoas ao nosso redor."
+   }
+  ]
+ },
+ "lideranca": {
+  "status": "confirmed",
+  "pessoas": [
+   {
+    "funcao": "Bispo",
+    "nome": "Luiz"
+   },
+   {
+    "funcao": "Pastora",
+    "nome": "Josefina"
+   }
+  ]
+ },
+ "oracao": {
+  "status": "confirmed",
+  "texto": "Você não precisa enfrentar tudo sozinho. Se desejar, entre em contato para saber como compartilhar seu pedido de oração."
+ },
+ "contribuicao": {
+  "status": "pending"
+ }
+}
